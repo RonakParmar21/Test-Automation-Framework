@@ -1,0 +1,43 @@
+[33mcommit ba5d0c24e2371542d8042b6a8e811fb4d96c5f77[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mfeature1[m[33m)[m
+Merge: 574124d c3ff12c
+Author: Ronak Parmar <parmarronak21112003@gmail.com>
+Date:   Sun Apr 19 15:35:47 2026 +0530
+
+    Resolve merge conflict
+
+[33mcommit 574124d52e1d767b150341362efa7b5252ac2e5a[m
+Author: Ronak Parmar <parmarronak21112003@gmail.com>
+Date:   Sun Apr 19 15:13:58 2026 +0530
+
+    Modified f1.txt by rahul
+
+[33mcommit c3ff12caa69b5984628f2f99a4e7d62df0e48bde[m[33m ([m[1;32mfeature2[m[33m)[m
+Author: Ronak Parmar <parmarronak21112003@gmail.com>
+Date:   Sun Apr 19 15:12:28 2026 +0530
+
+    Added raj content in f1.txt
+
+[33mcommit eb58dc7981e75f5d2f3b6d18472cdd90e93f0f58[m[33m ([m[1;32mmaster[m[33m)[m
+Merge: 97f3862 0625417
+Author: Ronak Parmar <parmarronak21112003@gmail.com>
+Date:   Sun Apr 19 15:03:48 2026 +0530
+
+    I have Merged branch 'feature2' to master
+
+[33mcommit 062541798d99c96f5d4f14b1229ed7478251fed7[m
+Author: Ronak Parmar <parmarronak21112003@gmail.com>
+Date:   Sun Apr 19 15:00:04 2026 +0530
+
+    Created Feature2
+
+[33mcommit 97f38629b745f964607088cd31e6856515ab1baf[m
+Author: Ronak Parmar <parmarronak21112003@gmail.com>
+Date:   Sun Apr 19 14:57:27 2026 +0530
+
+    Created Feature1
+
+[33mcommit fe10f4ae978069ca2719610e52b15290c592bb48[m
+Author: Ronak Parmar <parmarronak21112003@gmail.com>
+Date:   Sun Apr 19 13:42:49 2026 +0530
+
+    Created f1 f2 f3
